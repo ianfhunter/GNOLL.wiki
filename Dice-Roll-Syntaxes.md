@@ -99,4 +99,3 @@ There are some key-letters which may be used:
  - **P** - Persist. Use the initial Roll again
  - **S** - Scrap. Remove the initial roll (if there is no other value mentioned, 0 will be the result value) 
 
-Y
