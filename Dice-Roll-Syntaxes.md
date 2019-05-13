@@ -24,11 +24,21 @@ To use Fate dice, the syntax supports the following:
 ## Arithmetic
 
 Follows normal conventions
- - Add
- - Subtract
- - Multiply
- - Divide (Two variants, rounding up and rounding down)
- - Brackets
+ - Add (+)
+ - Subtract (-)
+ - Multiply (*)
+ - Divide (Two variants, rounding up(|) and rounding down(/))
+ - Modulo (%)
+ - Brackets (())
+
+## Dropping Values
+
+You might want to roll two dice and choose the higher or lower of the two in order to give you an *advantage* or *disadvantage*
+
+There isn't a consistent way to express this, so we have support for three major variants:
+- *Standard* Notation : 2d20H, 2d20L
+- *RoleGate* Notation : 2d20kh, 2d20kl
+- *Drop* Notation : 2d20Dl, 2d20Dh
 
 ## Exploding Dice
 
@@ -60,8 +70,6 @@ This seems an unlikely usecase as it involves many rolls, and at a tabletop, tha
 #### Negative Explosion
 This can be triggered with "~" instead of "!". It activates on the lowest number match rather than the highest. The rerolled values are subtracted from the total.
 
-
-
 ### Rerolling
 Rerolling is often based on conditions (e.g. reroll if result is a 1). There are two options when using these conditions
  - Reroll once 
@@ -69,5 +77,26 @@ Rerolling is often based on conditions (e.g. reroll if result is a 1). There are
 
 We represent these as "r" and "R" respectively.
 
+## Repeat Dice Rolls
+If you wish to run the same thing several times, you can use "xN" to re-do an operation. Note that this will produce N results, not 1.
 
+## Counting Successes
 
+In several games, the rolls may not be a matter of *if* your total of rolls is good, but *how many* good rolls you have.
+For this, we count the number of successes, according to a criteria. By default a max-face value is assumed to be a success, but you can change this, much like other condition changes.
+
+> 100dFc - Count how many Fate dice are +
+
+## Conditional Rolling
+
+Some systems may get you to roll subsequent rolls on certain conditions. For example, if you roll a 1 on a d20, maybe your magic spell explodes, causing 1d6 damage to everyone around them. To express this we use conditions.
+
+These follow a *ternary* syntax, which is to say:
+> initial_roll_and_condition[do_if_condition_met|otherwise_do_this]
+> d20#1[d6|p]
+
+There are some key-letters which may be used:
+ - **P** - Persist. Use the initial Roll again
+ - **S** - Scrap. Remove the initial roll (if there is no other value mentioned, 0 will be the result value) 
+
+Y
