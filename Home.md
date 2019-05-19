@@ -8,4 +8,4 @@ This project aims to deliver a full-comprehensive dice grammar that can be used 
 
 [[Dice Roll Syntaxes]]
 
-[[Tip!]]
+[Tip the developer!](https://paypal.me/ianfhunter/)
