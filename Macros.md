@@ -1,0 +1,7 @@
+Before rolling your dice, you can define some macros
+
+`$EvenSix= {2,4,6,8,10,12}`
+
+You can use ranges
+
+`$StandardAndAThirty  = {1..20, 30}`
