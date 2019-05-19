@@ -11,15 +11,7 @@ For the simple dice roll NdM, the syntax supports:
  - N for any integer value larger than 0
  - M for any integer value larger than 0.
 
-### Fate Dice
-
-Instead of a normal N-sided dice, your game may use 'Fate'-style dice. These dice are generally 6 sided with the values ('-', '-', ' ', ' ', '+', '+'. (Equivalent to a three sided dice).
-Internally these values are treated as -1, 0 and +1.
-
-To use Fate dice, the syntax supports the following:
- - **dF** - a single Fate die
- - **1dF** - a single Fate die
- - **2dF** - multiple Fate die
+See also: [[Alternative Dice Types]]
 
 ## Arithmetic
 
