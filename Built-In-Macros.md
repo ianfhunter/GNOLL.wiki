@@ -11,3 +11,12 @@
 ## C&A Dice
 
 ## Star Wars FFG
+
+## Directions
+> ↑, →, ↓, ←
+
+## Card Suits
+> ♠, ♣, ♥, ♦
+
+## Unicode Dice
+> ⚀, ⚁, ⚂, ⚃, ⚄, ⚅
