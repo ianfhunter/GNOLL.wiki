@@ -6,12 +6,24 @@
  - **1d4** - Single Die Roll with 4 Sides _(1,2,3,4) _
  - **2d4** - Multiple Die Rolls with 4 Sides _(1,2,3,4) + (1,2,3,4) _
 
+
 For the simple dice roll NdM, the syntax supports:
  - An absence of the value N
  - N for any integer value larger than 0
  - M for any integer value larger than 0.
 
 See also: [[Alternative Dice Types]]
+
+```
+   GM: Let's see how long it'll take you to get to this dungeon, roll a d5 and it'll take that many days.
+   Grindon the Brave: "d5"
+   Dice: [3]
+   GM: Roll three Fate die, if you get a minus, that'll mean you encountered something along the way.
+   Grindon the Brave: C'mon dice, I need to get that treasure! "3dF"
+   Dice: ["+"," ","+"]
+   Grindon the Brave: Yes! I'll read a book as I relax on the soothing journey!
+```
+
 
 ## Arithmetic
 
@@ -23,6 +35,18 @@ Follows normal conventions
  - Modulo (%)
  - Brackets (())
 
+```
+   GM: You have travelled for 3 days to get to this dungeon, at last you see the entrance, but alas! it is guarded by a goblin!
+   Gridon The Brave: I stab him
+   GM: Could've just asked him to get through, but okay - Roll to see if you hit
+   Grindon The Brave: That's a d20, plus my modifier.. so "1d20+4"
+   Dice: [16]
+   GM: Nice! You Hit! Roll Damage
+   Grindon The Brave: Sweet! "1d8+2"
+   Dice: [7]
+   GM: The goblin falls down in a heap. His mouth lets out a small whisper "Mother..."
+```
+
 ## Dropping Values
 
 You might want to roll two dice and choose the higher or lower of the two in order to give you an *advantage* or *disadvantage*
@@ -31,6 +55,16 @@ There isn't a consistent way to express this, so we have support for three major
 - *Standard* Notation : 2d20H, 2d20L
 - *RoleGate* Notation : 2d20kh, 2d20kl
 - *Drop* Notation : 2d20Dl, 2d20Dh
+
+
+```
+   GM: Alright, you step over the goblin's corpse and go inside. There's another one there. He hasn't seen you yet.
+   Gridon The Brave: I guess I should have talked to the other one, you were right. This one i will just stealth and put him to sleep.
+   GM: It's pretty dark in here, so I'll give you advantage on a stealth roll
+   Grindon The Brave: Nice, "2d20kh"
+   Dice: [20]
+   GM: You are the night itself. You take down the goblin before it can even react. 
+```
 
 ## Exploding Dice
 
@@ -49,6 +83,19 @@ As this system is not locked into particular rpg sets, you must define these in 
 
 We recommend creating a macro for common use cases:
 $DND_5E_EXPLOSION_SET=d12,d10,d8,d6,d4 ; d20![$DND_5E_EXPLOSION_SET]
+
+
+```
+   GM: You've come to a dead end, but the wall is lined with explosives from the goblin's mining equipment.
+   Gridon The Brave: I throw a match
+   GM: Oh.. Okay.. Roll a d3 and make it an exploding dice.
+   Grindon The Brave: Hmm.. Maybe I should have been a little more cautious.. "d3!"
+   Dice: [14]
+   GM: The explosion blasts you back into the last room. You take 14 damage and your ears ring.
+   Grindon The Brave: Ouch! 
+```
+> What the dice here was roll several max values (3,3,3,3) and finally a 1. A max value triggers another roll to be added on.
+
 
 ### Imploding dice
 
@@ -69,6 +116,17 @@ Rerolling is often based on conditions (e.g. reroll if result is a 1). There are
 
 We represent these as "r" and "R" respectively.
 
+
+```
+   GM: Well, you took a load of damage, but you did level up.
+   Gridon The Brave: Nice, I get my class feature - I can reroll 1s!
+   GM: Do you remember how to do that?
+   Grindon The Brave: Yep, I just do a "1d20r#1"
+   Dice: [9]
+   GM: Great. Remember, you could still get a 1 on your second roll.
+   Grindon The Brave: Yeah, but then I deserved it.
+```
+
 ## Repeat Dice Rolls
 If you wish to run the same thing several times, you can use "xN" to re-do an operation. Note that this will produce N results, not 1.
 
@@ -78,6 +136,18 @@ In several games, the rolls may not be a matter of *if* your total of rolls is g
 For this, we count the number of successes, according to a criteria. By default a max-face value is assumed to be a success, but you can change this, much like other condition changes.
 
 > 100dFc - Count how many Fate dice are +
+
+
+```
+   GM: There's a set of 4 levers on the wall, they seem to control the gate blocking you from the next room
+   Gridon The Brave: I randomly pull them up and down
+   GM: Uh.. Okay - Roll some fate die and if you get a "+" it's in the right position
+   Grindon The Brave: Cool - "4dFc"
+   Dice: [2]
+   GM: The gate shudders, but remains still
+   Grindon The Brave: Ugh, I hate puzzles. I'll just hit it with my axe..
+   GM: *Sigh*...
+```
 
 ## Conditional Rolling
 
