@@ -74,6 +74,20 @@ When a dice is marked as Exploding ("!"), if it rolls its maximum value, we will
 
 > Note: If you want to only re-roll once, look at "Rerolling" below instead.
 
+#### Multiple Explosions
+Note: if you explode multiple dice, they will be grouped together as a condition for explosion:
+
+```2d3! -> Explodes on (3)(3)```
+
+If you want to explode them individually try:
+
+```d3! + d3! -> Explodes on (3) and Explodes on (3)```
+
+### Penetrating Explosions
+When an explosion is set off, the range of the next dice is reduced by 1.
+e.g. d8,d7,d6,d5,d4,d3,d2,1
+
+
 ### Diminishing Explosions
 When an explosion is set off, we roll a smaller dice each time.
 e.g. 1d20,1d12,d10,d8,d6,d4
