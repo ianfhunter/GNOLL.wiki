@@ -1,8 +1,6 @@
-Welcome to the dice wiki!
+Welcome to the Dice Tower wiki!
 
-This project aims to deliver a full-comprehensive dice grammar that can be used in multiple platforms.
-
-![A new standard to standardize the existing standards. Oh no, there are even more standards now!](https://imgs.xkcd.com/comics/standards.png)
+The aim of DiceTower is to provide the world with a library to parse dice notation as simply as possible, that is fully featured and helps shape dice notation standards. 
 
 [[Technical Setup]]
 
