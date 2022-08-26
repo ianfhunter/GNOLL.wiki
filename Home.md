@@ -1,9 +1,8 @@
-Welcome to the Dice Tower wiki!
+Welcome to the GNOLL wiki!
 
-The aim of DiceTower is to provide the world with a library to parse dice notation as simply as possible, that is fully featured and helps shape dice notation standards. 
+The aim of GNOLL is to provide the world with a library to make parsing dice notation as simple as possible, without compromising on functionality or performance. We too wish to provide direction on shaping dice notation standards. 
 
-[[Technical Setup]]
+- Want to set up GNOLL? Read our [[Technical Setup]]
+- Want to understand dice notation? Try the comprehensive [[Dice Roll Syntaxes]]
 
-[[Dice Roll Syntaxes]]
-
-[Tip the developer!](https://paypal.me/ianfhunter/)
+[Tip the developer!](https://ko-fi.com/ianfhunter/)
