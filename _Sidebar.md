@@ -8,7 +8,12 @@
   </ul>
   <li>Technical Info
     <ul>
-      <li>[[Setup / Install]]</li>
+      <li>[[Common Info|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#common-pre-requisites]]</li>
+      <li>[[C/C++|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#cc]]</li>
+      <li>[[Python|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#python]]</li>
+      <li>[[Perl|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#perl]]</li>
+      <li>[[Other: via SWIG|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#swig]]</li>
+      <li>[[Other: via Shared Lib|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#shared-library]]</li>
     </ul>
   </li>
   <li>Errata
