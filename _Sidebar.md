@@ -2,11 +2,11 @@
 <ul>
   <li>Usage
   <ul>
-      <li>[[Dice Roll Syntaxes]]</li>
+      <li>[[Dice Roll Syntaxes|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes]]</li>
       <li>[[Built-In Macros]]</li>
-      <li>[[Creating Custom Macros]]</li>
+      <li>[[HowTo: Create Custom Macros|https://github.com/ianfhunter/GNOLL/wiki/Creating-Custom-Macros]]</li>
   </ul>
-  <li>Technical Info
+  <li>[[Technical Setup]]
     <ul>
       <li>[[Common Info|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#common-pre-requisites]]</li>
       <li>[[C/C++|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#cc]]</li>
@@ -16,12 +16,9 @@
       <li>[[Other: via Shared Lib|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#shared-library]]</li>
     </ul>
   </li>
-  <li>Errata
+  <li>Other
     <ul>
-      <li>[[Spreadsheets Comparisons of Features]]</li>
-      <li>[[Vote for Features! Leaderboard]]</li>
-      <li>[[Bug Reporting]]</li>
-      <li>[[Interesting Reads]]</li>
+      <li>[[Further Reading]]</li>
     </ul>
   </li>
 </ul>
