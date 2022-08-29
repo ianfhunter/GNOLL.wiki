@@ -5,6 +5,7 @@
       <li>[[Dice Roll Syntaxes|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes]]</li>
       <ul>
            <li>[[Basic Dice Rolling|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes#basic-dice]]</li>
+           <li>[[Ranges|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes#ranges]]</li>
       </ul>
       <li>[[Built-In Macros]]</li>
       <li>[[HowTo: Create Custom Macros|https://github.com/ianfhunter/GNOLL/wiki/Creating-Custom-Macros]]</li>
