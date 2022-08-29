@@ -1,26 +1,49 @@
-## Basic Dice
-### Simple Dice Rolls
+# Overview
+This page contains information on how to roll different dice operations and where relevant, the decisions behind the notation.
 
- - **1** - Constant Value
- - **d4** - Single Die Roll with 4 Sides _(1,2,3,4)_
- - **1d4** - Single Die Roll with 4 Sides _(1,2,3,4) _
- - **2d4** - Multiple Die Rolls with 4 Sides _(1,2,3,4) + (1,2,3,4) _
+# Basic Dice
 
+The basic form of a dice roll is _x**d**y_ where _x_, _y_ ∈ ℤ<sup>+</sup>. 
 
-For the simple dice roll NdM, the syntax supports:
- - An absence of the value N (Same as setting it to the value 1)
- - N for any integer value. Minus values are applied after the operation (e.g. -1d4 = -{1,2,3,4})
- - M for any positive integer value. A dice with negative sides is not supported.
+In plain english, this means that _x_ and _y_ are positive whole numbers (e.g. 1, 7, 138). 
 
-See also: [[Alternative Dice Types]]
+The value _x_ is the number of dice that you wish to roll. You can exclude this, and it'll be assumed you mean a single die.
+
+The value _y_ tells us how many sides the dice has. A regular six-sided die can be called a "d6". You can't exclude this value, because we won't be able to tell how many sides the dice has!
+
+It is assumed that the values on a dice start from 1. (e.g. a d6 dice would have values 1,2,3,4,5,6). If you want your dice to start from zero, you can replace the "d" with a "z" (**Note: Not Currently Implemented**). For more complicated number selections, see [the section on Ranges](#Ranges)
+
+## Examples
+
+ - `1` - A Constant Value. It will just return the value "1"
+ - `1d4` - A Single Die Roll with 4 Sides. It will return a value between 1 and 4.
+ - `d4` - This is the same as above, as _x_ is assumed to be 1.
+ - `2d4` - Roll 2 Dice with 4 Sides. It will return a value between 2 and 8. 
+ - `d` - This will return an error because there is no y term.
+
+## Grindon's Tale
 
 ```
-   GM: Let's see how long it'll take you to get to this dungeon, roll a d5 and it'll take that many days.
+   GM: Okay, Welcome to the game. Let's get started. You've just recieved a contract to explore a nearby dungeon. Roll a d5 and it'll take that many days."
    Grindon the Brave: "d5"
-   DiceTower: [3]
+   GNOLL: [3]
+   GM: Okay, you should have enough supplies for that trip. Saddle up and let's go!
+   Grindon the Brave: Onward to adventure! I'll pick up a book in the store to read on the road!
+   GM: There's a few book shops around here, That'll be 2d4 gold pieces when you eventually find an interesting one
+   Grindon the Brave: "2d4"
+   GNOLL: [7]
+   Grindon the Brave: "Ugh. Expensive, but it is a signed copy at least!"
+```
+
+
+# Ranges
+`TODO`
+
+
+```
    GM: Roll three Fate die, if you get a minus, that'll mean you encountered something along the way.
    Grindon the Brave: C'mon dice, I need to get that treasure! "3dF"
-   DiceTower: ["+"," ","+"]
+   GNOLL: ["+"," ","+"]
    Grindon the Brave: Yes! I'll read a book as I relax on the soothing journey!
 ```
 
@@ -40,10 +63,10 @@ Follows normal conventions
    Gridon The Brave: I stab him
    GM: Could've just asked him to get through, but okay - Roll to see if you hit
    Grindon The Brave: That's a d20, plus my modifier.. so "1d20+4"
-   DiceTower: [16]
+   GNOLL: [16]
    GM: Nice! You Hit! Roll Damage
    Grindon The Brave: Sweet! "1d8+2"
-   DiceTower: [7]
+   GNOLL: [7]
    GM: The goblin falls down in a heap. His mouth lets out a small whisper "Mother..."
 ```
 
@@ -62,7 +85,7 @@ There isn't a consistent way to express this, so we have support for three major
    Grindon The Brave: I guess I should have talked to the other one, you were right. This one i will just stealth and put him to sleep.
    GM: It's pretty dark in here, so I'll give you advantage on a stealth roll
    Grindon The Brave: Nice, "2d20kh"
-   DiceTower: [20]
+   GNOLL: [20]
    GM: You are the night itself. You take down the goblin before it can even react. 
 ```
 
@@ -104,7 +127,7 @@ $DND_5E_EXPLOSION_SET=d12,d10,d8,d6,d4 ; d20![$DND_5E_EXPLOSION_SET]
    Grindon The Brave: I throw a match
    GM: Oh.. Okay.. Roll a d3 and make it an exploding dice.
    Grindon The Brave: Hmm.. Maybe I should have been a little more cautious.. "d3!"
-   DiceTower: [14]
+   GNOLL: [14]
    GM: The explosion blasts you back into the last room. You take 14 damage and your ears ring.
    Grindon The Brave: Ouch! 
 ```
@@ -136,7 +159,7 @@ We represent these as "r" and "R" respectively.
    Grindon The Brave: Nice, I get my class feature - I can reroll 1s!
    GM: Do you remember how to do that?
    Grindon The Brave: Yep, I just do a "1d20r#1"
-   DiceTower: [9]
+   GNOLL: [9]
    GM: Great. Remember, you could still get a 1 on your second roll.
    Grindon The Brave: Yeah, but then I deserved it.
 ```
@@ -157,7 +180,7 @@ For this, we count the number of successes, according to a criteria. By default 
    Grindon The Brave: I randomly pull them up and down
    GM: Uh.. Okay - Roll some fate die and if you get a "+" it's in the right position
    Grindon The Brave: Cool - "4dFc"
-   DiceTower: [2]
+   GNOLL: [2]
    GM: The gate shudders, but remains still
    Grindon The Brave: Ugh, I hate puzzles. I'll just hit it with my axe..
    GM: *Sigh*...
