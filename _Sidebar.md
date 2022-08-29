@@ -2,13 +2,25 @@
 <ul>
   <li>Usage
   <ul>
-      <li>[[Dice Roll Syntaxes|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes]]</li>
+      <li>Dice Types</li>
       <ul>
-           <li>[[Basic Dice Rolling|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes#basic-dice]]</li>
-           <li>[[Ranges|https://github.com/ianfhunter/GNOLL/wiki/Dice-Roll-Syntaxes#ranges]]</li>
+           <li>[[Numeric Dice|https://github.com/ianfhunter/GNOLL/wiki/Numeric-Dice]]</li>
+           <li>[[Symbolic Dice|https://github.com/ianfhunter/GNOLL/wiki/Symbolic-Dice]]</li>
       </ul>
-      <li>[[Built-In Macros]]</li>
-      <li>[[HowTo: Create Custom Macros|https://github.com/ianfhunter/GNOLL/wiki/Creating-Custom-Macros]]</li>
+      <li>Dice Operations</li>
+      <ul>
+           <li>[[Common Dice Shorthand|https://github.com/ianfhunter/GNOLL/wiki/Alternative-Dice-Types]]</li>
+           <li>[[Arithmetic|https://github.com/ianfhunter/GNOLL/wiki/Arithmetic]]</li>
+           <li>[[Drop/Keep Notation|https://github.com/ianfhunter/GNOLL/wiki/Drop-Keep-Notation]]</li>
+           <li>[[Explosions & Implosions|https://github.com/ianfhunter/GNOLL/wiki/Explosions-&-Implosions]]</li>
+           <li>[[Rerolling|https://github.com/ianfhunter/GNOLL/wiki/Rerolling]]</li>
+           <li>[[Success Counting|https://github.com/ianfhunter/GNOLL/wiki/Success-Counting]]</li>
+      </ul>
+      <li>Macros</li>
+      <ul>
+           <li>[[Built-In Macros|https://github.com/ianfhunter/GNOLL/wiki/Built-In-Macros]]</li>
+           <li>[[Custom Macros|https://github.com/ianfhunter/GNOLL/wiki/Creating-Custom-Macros]]</li>
+      </ul>
   </ul>
   <li>[[Technical Setup]]
     <ul>
