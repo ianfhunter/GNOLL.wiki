@@ -1,0 +1,61 @@
+## Grindon's Tale
+
+```
+   GM: Okay, Welcome to the game. Let's get started. You've just received a contract to explore a nearby dungeon. Roll a d5 and it'll take that many days."
+   Grindon the Brave: "d5"
+   GNOLL: [3]
+   GM: Okay, you should have enough supplies for that trip. Saddle up and let's go!
+   Grindon the Brave: Onward to adventure! I'll pick up a book in the store to read on the road!
+   GM: There's a few book shops around here, That'll be 2d4 gold pieces when you eventually find an interesting one
+   Grindon the Brave: "2d4"
+   GNOLL: [7]
+   Grindon the Brave: "Ugh. Expensive, but it is a signed copy at least!"
+```
+
+What will happen next? [Continue to the next chapter!](#)
+
+
+# Basic Dice
+
+The basic form of a dice roll is _x**d**y_ where _x_, _y_ ∈ ℤ<sup>+</sup>. 
+
+In plain english, this means that _x_ and _y_ are positive whole numbers (e.g. 1, 7, 138). 
+
+The value _x_ is the number of dice that you wish to roll. You can exclude this, and it'll be assumed you mean a single die.
+
+The value _y_ tells us how many sides the dice has. A regular six-sided die can be called a "d6". You can't exclude this value, because we won't be able to tell how many sides the dice has!
+
+## Examples
+
+ - `1` - A Constant Value. It will just return the value "1"
+ - `1d4` - A Single Die Roll with 4 Sides. It will return a value between 1 and 4.
+ - `d4` - This is the same as above, as _x_ is assumed to be 1.
+ - `2d4` - Roll 2 Dice with 4 Sides. It will return a value between 2 and 8. 
+ - `d` - This will return an error because there is no y term.
+
+
+> 🤔 **But... Why?**
+>
+> The _x_d_y_ notation is one aspect of dice notation that is common for almost every application, so we don't have to make any choices here!
+
+# Zero Bias Notation
+
+It is assumed that the values on a dice start from 1. (e.g. a d6 dice would have values 1,2,3,4,5,6). Zero-Bias notation allows your dice to start from zero instead (e.g. z6 would have values 0,1,2,3,4,5).
+
+Rolling behaviour is identical to using 'd' for symbolic dice.
+
+> 🤔 **But... Why?**
+> 
+> There is inconsistency in various dice notation on how to represent zero-bias notation.
+>
+> Alternative representations include using a minus sign[ref](http://hjemmesider.diku.dk/~torbenm/Troll/manual.pdf) (i.e. d-6) but we consider this non-obvious as it could easy mean values from -1 to -6.
+
+# Ranges
+`TODO`
+
+> 🤔 **But... Why?**
+> 
+> There is inconsistency in various dice notation on how to represent zero-bias notation.
+>
+> Alternative representations include using a minus sign[ref](http://hjemmesider.diku.dk/~torbenm/Troll/manual.pdf) (i.e. d-6) but we consider this non-obvious as it could easy mean values from -1 to -6.
+
