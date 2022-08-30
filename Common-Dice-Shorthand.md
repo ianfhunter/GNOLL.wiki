@@ -22,6 +22,8 @@ Additionally you might find "dF.1", "dF.2" and "dF.3" elsewhere. (Not currently 
 - dF.2 - [+,+,-,-,0,0] (This is the same as the usual 'dF')
 - dF.1 - [+,0,-,0,0,0]
 
+As the number indicates how many plus and minus symbols to have on the dice, any number larger than 3 is treated as dF.3
+
 # Others
 
 If there is a common shorthand you are aware of that is not implemented you can file an issue or you can define custom dice by [[Creating Custom Macros]] .
