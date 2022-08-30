@@ -16,3 +16,5 @@ Symbolic dice have symbols on their sides instead of numbers. These could be let
 To specify a symbolic dice, the symbols must be listed as there's no way for the parser to know what comes next. This syntax is very similar to custom numeric ranges. A simple example is d{A,B,C,D}.
 
 Some operations work differently on Symbolic Dice than on Numeric Dice as they do not inherently have a value associated with them. For example numeric values of 1+1 would give a result of 2, but with symbolic dice A+A the result is AA. More of these differences are discussed in the operation descriptions themselves.
+
+All symbolic dice **must** be capitalized, so as not to conflict with other dice notation terms.
