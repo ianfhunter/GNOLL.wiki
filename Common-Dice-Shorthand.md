@@ -24,4 +24,4 @@ Additionally you might find "dF.1", "dF.2" and "dF.3" elsewhere. (Not currently 
 
 # Others
 
-If there is a common shorthand you are aware of that is not implemented you can file an issue or you can define custom dice with our [[Macros]] functionality
+If there is a common shorthand you are aware of that is not implemented you can file an issue or you can define custom dice by [[Creating Custom Macros]] .
