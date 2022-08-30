@@ -52,12 +52,13 @@ Rolling behaviour is identical to using 'd' for symbolic dice.
 >
 > It also conflicts with systems that have only one die and abbreviate from e.g. 2d6 to just "2d"
 
-# Ranges
-`TODO`
+# Custom Numeric Dice
+In the case where you need non-standard die sides (that do not start from 0/1, or do not regularly increment by 1), a custom dice can be made specifying the allowed values in braces.
+
+A simple prime number dice might look like d{2,3,5,7,11,13}.
+
+Where numbers are all consecutive, one can use a hyphen to indicate a range e.g. a die with sides 10,11,12,13,14,15 could be written as d{10-15}. This notation includes both the given start and end values in the pool of rollable values.
 
 > 🤔 **But... Why?**
 > 
-> There is inconsistency in various dice notation on how to represent zero-bias notation.
->
-> Alternative representations include using a minus sign[ref](http://hjemmesider.diku.dk/~torbenm/Troll/manual.pdf) (i.e. d-6) but we consider this non-obvious as it could easy mean values from -1 to -6.
-
+> With more complicated dice, brings more complicated syntax. However, we want to keep the syntax as straightforward as possible. 
