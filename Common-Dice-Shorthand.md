@@ -16,7 +16,7 @@ To use Fate dice, the syntax supports the following:
 ## Alternative Fate Dice
 
 Some systems represent Fate dice as U instead of dF. dF is the most popular choice so we have chosen to stick with it.
-Additionally you might find "dF.1", "dF.2" and "dF.3" elsewhere. (Not currently supported, but planned, see #110). These expand to:
+Additionally you might find "dF.1", "dF.2" and "dF.3" elsewhere. (Not currently supported, but planned, see [#110](https://github.com/ianfhunter/GNOLL/issues/110)). These expand to:
 
 - dF.3 - [+,+,+,-,-,-] 
 - dF.2 - [+,+,-,-,0,0] (This is the same as the usual 'dF')
