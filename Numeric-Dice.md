@@ -43,6 +43,8 @@ The value _y_ tells us how many sides the dice has. A regular six-sided die can 
 > 🤔 **But... Why?**
 >
 > The _x_d_y_ notation is one aspect of dice notation that is common for almost every application, so we don't have to make any choices here!
+>
+> D without y (as seen in the last example) can default to a set number of sides if a game system only uses one type of dice. However, this default can change between games so as a generic notation we do not assume a value.
 
 # Zero Bias Notation
 
