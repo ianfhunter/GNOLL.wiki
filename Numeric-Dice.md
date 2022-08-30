@@ -1,7 +1,7 @@
 ## Grindon's Tale
 
 ```
-   GM: Okay, Welcome to the game. Let's get started. You've just received a contract to explore a nearby dungeon. Roll a d5 and it'll take that many days."
+   GM (Game Master): Okay, Welcome to the game. Let's get started. You've just received a contract to explore a nearby dungeon. Roll a d5 and it'll take that many days."
    Grindon the Brave: "d5"
    GNOLL: [3]
    GM: Okay, you should have enough supplies for that trip. Saddle up and let's go!
@@ -10,6 +10,12 @@
    Grindon the Brave: "2d4"
    GNOLL: [7]
    Grindon the Brave: "Ugh. Expensive, but it is a signed copy at least!"
+
+   GM: You catch the next wagon out of town and buildings start changing into fields of wheat and barley as it moves out. The journey is long and... "z4"
+   GNOLL: [0]
+   GM: Uneventful! You make it to the dungeon unabated. However, at the entrance stands.. d{2,4,5}
+   GNOLL: [2]
+   GM: Two goblins! Dressed up in rusted armour and bent weaponry, as if protecting the entrance.
 ```
 
 What will happen next? [Continue to the next chapter!](#)
@@ -62,3 +68,5 @@ Where numbers are all consecutive, one can use a hyphen to indicate a range e.g.
 > 🤔 **But... Why?**
 > 
 > With more complicated dice, brings more complicated syntax. However, we want to keep the syntax as straightforward as possible. 
+>
+> We note however that there are sometimes easier ways to do these dice if you think about them. e.g. the latter dice could be represented as d6+9
