@@ -1,22 +1,14 @@
-[Get ideas here for suggestions to add](https://boardgamegeek.com/geeklist/37741/dice-dicey-love-affair): 
+Here are a sample of the dice that can be used via Macro Accessors
 
-## Poker Dice
-> 9, 10, J, K, Q, A
+| Dice Type | Possible Values | Macro Accessor | 
+| --------- | --------------- | -------------- |
+| Poker Dice | 9, 10, J, K, Q, A | #POKER_DICE |
+| Chess Dice | Pawn, Knight, Bishop, Rook, Queen, and King | #CHESS_DICE |
+| Directions | NORTH, SOUTH, WEST, EAST | #DIRECTION_D4 |
+| Card Suits| CLUBS, DIAMONDS, HEARTS, SPADES | #CARD_SUIT |
+| Zodiac | Aries through Pisces | #ZODIAC |
+| Planets | Sun, Moon, Mercury through Pluto, Ascending Node, and Descending Node | #PLANETS |
 
-## Chess Dice
+More can be found in the `builtins/` folder [here](https://github.com/ianfhunter/GNOLL/tree/main/builtins)
 
-## Fate Dice
-> -, 0, +
 
-## C&A Dice
-
-## Star Wars FFG
-
-## Directions
-> ↑, →, ↓, ←
-
-## Card Suits
-> ♠, ♣, ♥, ♦
-
-## Unicode Dice
-> ⚀, ⚁, ⚂, ⚃, ⚄, ⚅
