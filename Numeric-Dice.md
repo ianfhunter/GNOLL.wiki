@@ -65,14 +65,16 @@ In the case where you need non-standard die sides (that do not start from 0/1, o
 
 A simple prime number dice might look like d{2,3,5,7,11,13}.
 
-Where numbers are all consecutive, one can use a hyphen to indicate a range e.g. a die with sides 10,11,12,13,14,15 could be written as d{10-15}. This notation includes both the given start and end values in the pool of rollable values.
+Where numbers are all consecutive, one can use a hyphen to indicate a range e.g. a die with sides 10,11,12,13,14,15 could be written as d{10..15}. This notation includes both the given start and end values in the pool of rollable values.
 
 ## Examples
  - d{} - produces an error for a die with no sides is not a die at all
- - d{1,3-6} - produces a value between 1 and 6, but excluding 2
+ - d{1,3..6} - produces a value between 1 and 6, but excluding 2
 
 > 🤔 **But... Why?**
 > 
 > With more complicated dice, brings more complicated syntax. However, we want to keep the syntax as straightforward as possible. 
 >
 > We note however that there are sometimes easier ways to do these dice if you think about them. e.g. the latter dice could be represented as d6+9
+>
+> We choose .. instead of - to avoid confusion with minus math
