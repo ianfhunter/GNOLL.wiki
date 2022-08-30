@@ -18,7 +18,7 @@
    GM: Two goblins! Dressed up in rusted armour and bent weaponry, as if protecting the entrance.
 ```
 
-What will happen next? [Continue to the next chapter!](#)
+What will happen next? [Continue to the next chapter!](https://github.com/ianfhunter/GNOLL/wiki/Symbolic-Dice)
 
 
 # Basic Dice
