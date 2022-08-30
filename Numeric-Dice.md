@@ -49,6 +49,8 @@ Rolling behaviour is identical to using 'd' for symbolic dice.
 > There is inconsistency in various dice notation on how to represent zero-bias notation.
 >
 > Alternative representations include using a minus sign[ref](http://hjemmesider.diku.dk/~torbenm/Troll/manual.pdf) (i.e. d-6) but we consider this non-obvious as it could easy mean values from -1 to -6.
+>
+> It also conflicts with systems that have only one die and abbreviate from e.g. 2d6 to just "2d"
 
 # Ranges
 `TODO`
