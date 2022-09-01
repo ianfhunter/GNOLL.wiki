@@ -26,6 +26,7 @@
     <ul>
       <li>[[Common Info|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#common-pre-requisites]]</li>
       <li>[[C/C++|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#cc]]</li>
+      <li>[[Go|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#go]]</li>
       <li>[[Python|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#python]]</li>
       <li>[[Perl|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#perl]]</li>
       <li>[[Other: via SWIG|https://github.com/ianfhunter/GNOLL/wiki/Technical-Setup#swig]]</li>
