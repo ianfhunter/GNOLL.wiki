@@ -15,10 +15,15 @@ sudo apt-get install bison flex make python3-pip -y
 make all
 ```
 
-## Python
-Available from [PyPi](https://pypi.org/project/dice-tower/)
+## Go
 ```
-pip install dice-tower
+make go
+```
+
+## Python
+Available from [PyPi](https://pypi.org/project/gnoll/)
+```
+pip install gnoll
 ```
 If you are running from sourcecode:
 ```
