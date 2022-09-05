@@ -9,7 +9,7 @@
       </ul>
       <li>Dice Operations</li>
       <ul>
-           <li>[[Common Dice Shorthand|https://github.com/ianfhunter/GNOLL/wiki/Alternative-Dice-Types]]</li>
+           <li>[[Common Dice Shorthand|https://github.com/ianfhunter/GNOLL/wiki/Common-Dice-Shorthand]]</li>
            <li>[[Arithmetic|https://github.com/ianfhunter/GNOLL/wiki/Arithmetic]]</li>
            <li>[[Drop/Keep Notation|https://github.com/ianfhunter/GNOLL/wiki/Drop-Keep-Notation]]</li>
            <li>[[Explosions & Implosions|https://github.com/ianfhunter/GNOLL/wiki/Explosions-&-Implosions]]</li>
