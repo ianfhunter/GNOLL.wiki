@@ -1,5 +1,16 @@
+# Grindon's Adventure
+```
+   GM: Well, you took a load of damage, but you did level up.
+   Grindon: Nice, I get my class feature - I can reroll 1s!
+   GM: Do you remember how to do that?
+   Grindon: Yep, I just do a "1d20r#1"
+   GNOLL: [9]
+   GM: Great. Remember, you could still get a 1 on your second roll.
+   Grindon: Yeah, but then I deserved it.
+```
 
-### Rerolling
+
+# Rerolling
 Rerolling is often based on conditions (e.g. reroll if result is a 1). There are two options when using these conditions
  - Reroll once 
  - Reroll until the condition is no longer true.
@@ -7,20 +18,15 @@ Rerolling is often based on conditions (e.g. reroll if result is a 1). There are
 We represent these as "r" and "R" respectively.
 
 
-```
-   GM: Well, you took a load of damage, but you did level up.
-   Grindon The Brave: Nice, I get my class feature - I can reroll 1s!
-   GM: Do you remember how to do that?
-   Grindon The Brave: Yep, I just do a "1d20r#1"
-   GNOLL: [9]
-   GM: Great. Remember, you could still get a 1 on your second roll.
-   Grindon The Brave: Yeah, but then I deserved it.
-```
-
 ## Repeat Dice Rolls
 If you wish to run the same thing several times, you can use "xN" to re-do an operation. Note that this will produce N results, not 1.
 
 
+## Conditional Rolling
+
+*UNDER CONSTRUCTION*
+
+<!--
 ```
    GM: There's a set of 4 levers on the wall, they seem to control the gate blocking you from the next room
    Grindon The Brave: I randomly pull them up and down
@@ -32,8 +38,6 @@ If you wish to run the same thing several times, you can use "xN" to re-do an op
    GM: *Sigh*...
 ```
 
-## Conditional Rolling
-
 Some systems may get you to roll subsequent rolls on certain conditions. For example, if you roll a 1 on a d20, maybe your magic spell explodes, causing 1d6 damage to everyone around them. To express this we use conditions.
 
 These follow a *ternary* syntax, which is to say:
@@ -43,3 +47,4 @@ These follow a *ternary* syntax, which is to say:
 There are some key-letters which may be used:
  - **P** - Persist. Use the initial Roll again
  - **S** - Scrap. Remove the initial roll (if there is no other value mentioned, 0 will be the result value) 
+-->
