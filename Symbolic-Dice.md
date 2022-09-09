@@ -18,3 +18,8 @@ To specify a symbolic dice, the symbols must be listed as there's no way for the
 Some operations work differently on Symbolic Dice than on Numeric Dice as they do not inherently have a value associated with them. For example numeric values of 1+1 would give a result of 2, but with symbolic dice A+A the result is AA. More of these differences are discussed in the operation descriptions themselves.
 
 All symbolic dice **must** be capitalized, so as not to conflict with other dice notation terms.
+
+> 🤔 But... Why?
+
+> There are several overlaps in notation that cannot be distinguished from one another usually.
+> One example is a d66, which usually is a 66-sided die, but in some systems one d6 represents the tens digit, and the other the single digit (Meaning that values like 60 cannot be represented). Our solution is to keep traditional notation in lowercase and allow overlapping logic to share names, but captialized (d66 vs D66).
