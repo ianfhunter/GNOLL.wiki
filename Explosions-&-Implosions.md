@@ -1,3 +1,17 @@
+# Grindon's Adventure
+```
+   Grindon: Oh gosh, uh. What's in the room?! How close is the gnoll?
+   GM: He's just coming through the door. There's a small table, a chest and some barrels of oil.
+   Grindon: Oil! I light a torch and throw a match, diving back into the fireplace.
+   GM: This is gonna be a close one! Roll an athletics check to get into the fireplace and an exploding d6 for the barrel of oil.
+   Grindon: Okay that's... 1d20+4 then... d6!
+   GNOLL: [18]
+   GNOLL: [25]
+   GM: The explosion blasts behind you as you dive inside. You still take 4 damage as you smash into the stone and your ears ring as the barrel bursts, evaporating the gnoll.
+   Grindon The Brave: Ouch! 
+   GM: I'm pretty sure whatever else is in this cave heard that too :)
+```
+
 # Traditional Explosions
 
 When a dice is marked as Exploding ("!"), if it rolls its maximum value, we will reroll it one again and add the result. If it keeps hitting the max value, we keep rolling.
@@ -29,15 +43,7 @@ We recommend creating a macro for common use cases:
 $DND_5E_EXPLOSION_SET=d12,d10,d8,d6,d4 ; d20![$DND_5E_EXPLOSION_SET]
 
 
-```
-   GM: You've come to a dead end, but the wall is lined with explosives from the goblin's mining equipment.
-   Grindon The Brave: I throw a match
-   GM: Oh.. Okay.. Roll a d3 and make it an exploding dice.
-   Grindon The Brave: Hmm.. Maybe I should have been a little more cautious.. "d3!"
-   GNOLL: [14]
-   GM: The explosion blasts you back into the last room. You take 14 damage and your ears ring.
-   Grindon The Brave: Ouch! 
-```
+
 > What the dice here was roll several max values (3,3,3,3) and finally a 1. A max value triggers another roll to be added on.
 
 
