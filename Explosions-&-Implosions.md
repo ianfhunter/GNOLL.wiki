@@ -28,11 +28,17 @@ If you want to explode them individually try:
 ```d3! + d3! -> Explodes on (3) and Explodes on (3)```
 
 # Penetrating Explosions
-When an explosion is set off, the range of the next dice is reduced by 1.
-e.g. d8,d7,d6,d5,d4,d3,d2,1
+When an explosion is set off, the range of the next dice is reduced by 1 step. As we don't want to encode any system specific mechanics here, the 'steps' of dice need to be specified.
+
+> {d4,d6,d8,d10,d12,d20}!p
+
+Not Implemented Yet. See [Issue #11](https://github.com/ianfhunter/GNOLL/issues/11) 
 
 
 # Diminishing Explosions
+*Under Construction*
+
+<!---
 When an explosion is set off, we roll a smaller dice each time.
 e.g. 1d20,1d12,d10,d8,d6,d4
 
@@ -42,19 +48,24 @@ As this system is not locked into particular rpg sets, you must define these in 
 We recommend creating a macro for common use cases:
 $DND_5E_EXPLOSION_SET=d12,d10,d8,d6,d4 ; d20![$DND_5E_EXPLOSION_SET]
 
-
-
 > What the dice here was roll several max values (3,3,3,3) and finally a 1. A max value triggers another roll to be added on.
-
+-->
 
 # Imploding dice
 
+*UNDER CONSTRUCTION*
+
+<--
 There is no consistent standard for imploding dice. Here are a few candidates:
  - [Inverse Explosion - Rerolling when not matching your number](https://www.welshpiper.com/imploding-dice/)
  - [Negative Explosion](http://www.firehawkgames.biz/?qa_faqs=what-is-an-imploding-dice-roll)
+-->
 
 ## Inverse Explosion
-This seems an unlikely usecase as it involves many rolls, and at a tabletop, that's not quite feasible. Until this is clarified, it is deemed out of current version scope
+This seems an unlikely use case as it involves many rolls, and at a tabletop, that's not quite feasible. Until this is clarified, it is deemed out of the current scope of the project
+
+(TODO: Add Explanation)
 
 ## Negative Explosion
+*UNDER CONSTRUCTION*
 This can be triggered with "~" instead of "!". It activates on the lowest number match rather than the highest. The rerolled values are subtracted from the total.
