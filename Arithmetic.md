@@ -8,7 +8,6 @@
    GM: There's another door, but... it's locked!
 ```
 
-# Math
 ## Numeric Dice
 For Numeric Dice, math follows normal conventions.
  - Add (+): 
